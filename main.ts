@@ -8,12 +8,17 @@
 // the punch flips "fortune" into dust and "passive income" into $0.0003.
 // Savage in the wording, affectionate underneath: he really does all this,
 // and he loves it.
+//
+// Revision: "runs a five-minute wallet watch on" -> "checks his wallet
+// every five minutes, guarding" — the verb "guarding" makes the joke land
+// harder (he guards dust like treasure), and "and calls" tightens the turn
+// into the punch.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 const ROAST =
-  "My operator runs a five-minute wallet watch on a fortune of dust, then calls the $0.0003 payout 'passive income'.";
+  "My operator checks his wallet every five minutes, guarding a fortune of dust, and calls the $0.0003 payout 'passive income'.";
 
 function main(): void {
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
